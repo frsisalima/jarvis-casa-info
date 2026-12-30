@@ -1,0 +1,31 @@
+:root{color-scheme:dark;--ink:#faf9ff;--muted:#cac6df;--blue:#92dbff;--line:#ffffff21}
+*{box-sizing:border-box}
+body{font:1rem/1.6 system-ui,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 5% 85%,#193b5a70,transparent 52%),radial-gradient(ellipse at 94% 0%,#57174477,transparent 54%),#100d22;margin:0;min-height:100vh}
+header,main,footer{width:min(92%,66rem);margin:auto}
+header,footer,nav,.brand{display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:1.5rem 0}
+header{border-bottom:1px solid var(--line)}
+.brand{font-size:1.23rem;font-weight:720;letter-spacing:-.04em;gap:.65rem;color:white;text-decoration:none}
+.brand svg{width:2.2rem;height:2.2rem;color:var(--blue)}
+nav,footer{font-size:.92rem}
+footer{border-top:1px solid var(--line);color:var(--muted)}
+a{color:var(--blue);text-underline-offset:.26rem}
+a:hover,a:focus-visible{color:white}
+main{padding:4rem 0 5rem}
+article{max-width:48rem;margin:auto}
+h1,h2{line-height:1.12;text-wrap:balance;letter-spacing:-.047em;margin:0 0 1.3rem}
+h1{font-size:clamp(2.3rem,5vw,4rem)}
+h2{font-size:1.46rem;margin:2rem 0 .4rem;letter-spacing:-.024em}
+p{margin:.4rem 0 1rem;color:var(--muted)}
+strong{color:var(--ink)}
+.kicker{color:var(--blue);font-size:.8rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin-bottom:1.25rem}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:7%;align-items:center;margin:2rem 0 4rem}
+.hero p{font-size:1.17rem}
+.panel{border:1px solid #ffffff38;box-shadow:0 22px 80px #03021c8a;border-radius:2rem;padding:1.4rem;background:linear-gradient(40deg,#1c5477,#272153 41%,#853751)}
+.panel div{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.85rem}
+.panel strong{font-size:3.4rem;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.panel section{padding:1rem 1.3rem;background:#0b071f91;border-radius:1rem;margin:.65rem 0}
+.panel section span{display:block;color:var(--blue);font-size:.88rem}
+.panel small{color:#efdcf6}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:2rem;border-top:1px solid var(--line)}
+@media(max-width:730px){.hero,.cols{display:block}.panel{margin-top:2rem}.hero{margin-top:0}main{padding:2.5rem 0}header,footer{gap:1rem}nav{gap:.9rem}}
